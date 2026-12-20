@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.mcngames.crumpetexpress",
+    "sha256_cert_fingerprints": ["0C:97:29:3A:46:CE:5E:1A:9C:27:09:FC:45:1D:05:76:B3:B5:AE:53:7C:F5:B6:9E:16:6C:2D:BC:9F:26:E8:99"]
+  }
+}]
